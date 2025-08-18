@@ -1,12 +1,22 @@
-# React + Vite
+**React To-Do App**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple and clean to-do list application built with React and styled with Tailwind CSS. It provides a straightforward way to manage your daily tasks, helping you stay organized and productive.
+<br>
 
-Currently, two official plugins are available:
+**🚀 Features**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add Tasks: Quickly add new to-do items.
 
-## Expanding the ESLint configuration
+Mark as Complete: Toggle the status of a task with a single click.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Delete Tasks: Remove completed or unwanted tasks from the list.
+
+Responsive Design: The app is fully responsive and looks great on both desktop and mobile devices.
+
+<br>
+
+**🛠️ Tech Stack**
+
+React: A JavaScript library for building user interfaces.
+
+Tailwind CSS: A utility-first CSS framework for rapid and responsive UI development.
